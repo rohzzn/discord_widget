@@ -1,5 +1,7 @@
 # Discord Profile Widget Updater
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
+
 A lightweight background service that keeps a Discord profile widget in sync with live personal stats. It polls external APIs on a schedule and pushes updates to Discord's widget profile endpoint.
 
 > **New to Discord widgets?** Start with the full setup guide: [How to Build Discord Profile Widgets](https://www.rohan.run/writing/discord-widgets). That walkthrough covers the Developer Portal, OAuth, bot tokens, and publishing your widget layout. This repository is the runtime that keeps your widget data fresh after that initial setup.
